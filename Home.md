@@ -1,4 +1,4 @@
-Welcome to the OpenCWKeyerMK2 wiki!
+# Welcome to the Open CW Keyer MK2 documentation
 
 KIT will be available from http://www.hamshop.cz
 
