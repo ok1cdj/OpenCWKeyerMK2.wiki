@@ -1,4 +1,4 @@
-Kit is easy to build, all SMD parts are **presoldered** on the PCB. 
+Kit is easy to build, all SMD parts are **presoldered** on the PCB. Seven easy steps.
 ### Step 1 - Headers for Arduino
 Solder conectors for Arduino Nano.
 
@@ -33,7 +33,7 @@ Solder potenciometer.
 <img src="https://github.com/ok1cdj/OpenCWKeyerMK2/raw/master/images/opencwkeyermk2-pot.jpg" width="500">
 
 [  ]
-### Step 5 - Arduino
+### Step 7 - Arduino
 Solder pin headers to Arduino Nano. Put pin headers to connectors on keyer PCB and then put Arduino to it and then
 solder all pins.
  
