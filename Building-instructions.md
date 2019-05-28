@@ -42,3 +42,5 @@ solder all pins.
 Now is board finished and you can try to upload firmware.
 
 [  ]
+
+### Step 8 - Final assembly
