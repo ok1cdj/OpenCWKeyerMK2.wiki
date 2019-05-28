@@ -12,5 +12,8 @@ Configure features in **keyer_features_and_options_opencwkeyer_mk2.h**
 # Step 3 - Compile and upload
 Select Arduino Nano with ATMEGA328 in Arduino IDE and go to Upload.
 
+**PGM jumper in back side of Keyer must be removed for firmware upload.**
+
+
 
  
